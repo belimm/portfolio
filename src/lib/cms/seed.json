@@ -3,68 +3,69 @@
   "profile": {
     "name": "Berk Limoncu",
     "pronunciation": "/beɾk/",
-    "role": "Full-stack & mobile developer",
-    "location": "Berlin, Germany",
-    "intro": "I build ==software that has to work==. Lending systems for a bank, consumer apps on the App Store, and a thesis on when microservices are worth it.",
-    "about": "Full-stack developer working mostly with React, TypeScript, Node.js and Spring Boot. I've spent my time in fintech and healthcare, where reliability matters more than novelty, and I care a lot about a code review culture that's respectful and useful.",
+    "role": "AI Engineer · Full Stack",
+    "location": "Denizli, Türkiye",
+    "intro": "I build ==AI systems that show their sources==, from model training to the product around them.",
+    "about": "AI Engineer with a full-stack background, working mostly with Python/FastAPI, Next.js and TypeScript, with Java/Spring Boot behind me. At Ravon Group I worked on Ravon Sage, an on-premise AI assistant for companies, and Sage Legal, which answers with its sources and can run entirely on a firm's own servers. Before that I built KYC services and partner integrations at Fibabanka, where reliability mattered more than novelty.",
     "email": "berk.limoncu@gmail.com",
     "github_url": "https://github.com/belimm",
     "linkedin_url": "https://www.linkedin.com/in/berklimoncu",
     "available": true,
-    "availability_note": "Open to full-time roles and freelance work",
+    "availability_note": "Open to AI Engineer and full-stack roles, and freelance projects",
     "translations": {
       "tr": {
-        "role": "Full-stack ve mobil geliştirici",
-        "location": "Berlin, Almanya",
-        "intro": "==Sorunsuz çalışması gereken yazılımlar== geliştiriyorum: banka kredi sistemleri, App Store uygulamaları ve mikroservislerin ne zaman değdiği üzerine bir tez.",
-        "about": "Çoğunlukla React, TypeScript, Node.js ve Spring Boot ile çalışan bir full-stack geliştiriciyim. Güvenilirliğin yenilikten daha önemli olduğu fintech ve sağlık alanlarında çalıştım. Saygılı ve gerçekten işe yarayan bir code review kültürüne çok önem veriyorum.",
-        "availability_note": "Tam zamanlı pozisyonlara ve freelance işlere açığım"
+        "role": "Yapay Zekâ Mühendisi · Full Stack",
+        "location": "İstanbul, Türkiye",
+        "intro": "==Kaynağını gösteren yapay zekâ sistemleri== geliştiriyorum: model eğitiminden etrafındaki ürüne kadar.",
+        "about": "Full-stack geçmişi olan bir yapay zekâ mühendisiyim; çoğunlukla Python/FastAPI, Next.js ve TypeScript ile çalışıyorum, öncesinde Java/Spring Boot ile çalıştım. Ravon Group'ta, şirketler için kendi sunucularında (on-premise) çalışan yapay zekâ asistanı Ravon Sage ve kaynağını göstererek cevap veren, tamamen büronun kendi sunucularında çalışabilen Sage Legal üzerinde çalıştım. Öncesinde Fibabanka'da, güvenilirliğin yenilikten önemli olduğu KYC servisleri ve partner entegrasyonları geliştirdim.",
+        "availability_note": "Yapay zekâ mühendisi ve full-stack pozisyonlara, freelance projelere açığım"
       }
     }
   },
   "projects": [
     {
-      "id": "acc8b00f",
-      "title": "Scalable Analyzer",
-      "subtitle": "Master's thesis",
-      "description": "Built the same system twice, once as a monolith and once as microservices, and measured both under load with Prometheus and JMeter to see where the split pays off and where it only adds cost.",
-      "year": "2025",
-      "image_url": "/images/scalable-analyzer.png",
-      "link": "/thesis.pdf",
+      "id": "f462ce77",
+      "title": "Sage Legal",
+      "subtitle": "Private AI for law firms · Ravon Group",
+      "description": "Legal research, drafting, deadlines and agents in one platform. Every answer shows its source, across 13M+ Turkish court decisions and the firm's own documents, and the whole system can run on the firm's servers or fully offline.",
+      "year": "2026",
+      "image_url": "/images/ravon-sage.png",
+      "link": "https://www.ravonsage.com",
       "tags": [
-        "Java",
-        "Spring Boot",
-        "Docker",
-        "Prometheus",
-        "JMeter"
+        "Python",
+        "FastAPI",
+        "Next.js",
+        "LLMs",
+        "RAG",
+        "Vector DB",
+        "Docker"
       ],
       "visible": true,
       "translations": {
         "tr": {
-          "subtitle": "Yüksek lisans tezi",
-          "description": "Aynı sistemi iki kez kurdum: bir kez monolit, bir kez mikroservis olarak. İkisini de Prometheus ve JMeter ile yük altında ölçerek ayrışmanın nerede karşılığını verdiğini, nerede yalnızca maliyet eklediğini inceledim."
+          "subtitle": "Hukuk büroları için özel yapay zekâ · Ravon Group",
+          "description": "Hukuki araştırma, taslak hazırlama, süre takibi ve ajanlar tek platformda. Her cevap kaynağını gösteriyor (13 milyondan fazla Türk mahkeme kararı ve büronun kendi belgeleri); sistemin tamamı büronun kendi sunucularında ya da tamamen çevrimdışı çalışabiliyor."
         }
       }
     },
     {
-      "id": "2afe57c1",
-      "title": "Peeka",
-      "subtitle": "iOS app · Future baby generator",
-      "description": "A consumer app that takes two photos and generates what a couple's baby might look like. I built the React Native client, the Node.js backend and the image generation pipeline.",
-      "year": "2024",
-      "image_url": "/images/peeka.webp",
-      "link": "https://apps.apple.com/us/app/future-baby-generator-peeka/id6738985115",
+      "id": "8d2f6b1e",
+      "title": "Ravon Sage",
+      "subtitle": "On-premise AI assistant · Ravon Group",
+      "description": "A private AI assistant that runs on a company's own servers. It prepares reports, runs automations and connects to tools such as Google, Microsoft and Slack.",
+      "year": "2026",
+      "image_url": "",
+      "link": "",
       "tags": [
-        "React Native",
-        "Node.js",
-        "Firebase",
-        "AWS"
+        "LLMs",
+        "On-premise inference",
+        "Integrations"
       ],
       "visible": true,
       "translations": {
         "tr": {
-          "subtitle": "iOS uygulaması · Gelecekteki bebeğini gör",
-          "description": "İki fotoğraftan bir çiftin bebeğinin nasıl görünebileceğini üreten bir tüketici uygulaması. React Native istemcisini, Node.js backend'ini ve görsel üretim hattını ben geliştirdim."
+          "subtitle": "Şirket içi (on-premise) yapay zekâ asistanı · Ravon Group",
+          "description": "Şirketin kendi sunucularında çalışan özel bir yapay zekâ asistanı. Raporlar hazırlıyor, otomasyonlar çalıştırıyor ve Google, Microsoft ve Slack gibi araçlara bağlanıyor."
         }
       }
     },
@@ -93,10 +94,77 @@
       }
     },
     {
+      "id": "2afe57c1",
+      "title": "Peeka",
+      "subtitle": "iOS app · Future baby generator",
+      "description": "A consumer app that takes two photos and generates what a couple's baby might look like. I built the React Native client, the Node.js backend and the image generation pipeline.",
+      "year": "2024",
+      "image_url": "/images/peeka.webp",
+      "link": "https://apps.apple.com/us/app/future-baby-generator-peeka/id6738985115",
+      "tags": [
+        "React Native",
+        "Node.js",
+        "Firebase",
+        "AWS"
+      ],
+      "visible": true,
+      "translations": {
+        "tr": {
+          "subtitle": "iOS uygulaması · Gelecekteki bebeğini gör",
+          "description": "İki fotoğraftan bir çiftin bebeğinin nasıl görünebileceğini üreten bir tüketici uygulaması. React Native istemcisini, Node.js backend'ini ve görsel üretim hattını ben geliştirdim."
+        }
+      }
+    },
+    {
+      "id": "acc8b00f",
+      "title": "Scalable Analyzer",
+      "subtitle": "Master's thesis",
+      "description": "Built the same system twice, once as a monolith and once as microservices, and measured both under load with Prometheus and JMeter to see where the split pays off and where it only adds cost.",
+      "year": "2025",
+      "image_url": "/images/scalable-analyzer.png",
+      "link": "/thesis.pdf",
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "Docker",
+        "Prometheus",
+        "JMeter"
+      ],
+      "visible": true,
+      "translations": {
+        "tr": {
+          "subtitle": "Yüksek lisans tezi",
+          "description": "Aynı sistemi iki kez kurdum: bir kez monolit, bir kez mikroservis olarak. İkisini de Prometheus ve JMeter ile yük altında ölçerek ayrışmanın nerede karşılığını verdiğini, nerede yalnızca maliyet eklediğini inceledim."
+        }
+      }
+    },
+    {
+      "id": "f315f93a",
+      "title": "Mirana & Polywhisper",
+      "subtitle": "Polymarket trading bots · freelance",
+      "description": "Automated trading bots for Polymarket prediction markets, controlled from Telegram. An LLM reads social media to gauge sentiment around a market before the bots act on it.",
+      "year": "2024-2025",
+      "image_url": "",
+      "link": "",
+      "tags": [
+        "Telegram",
+        "LLMs",
+        "Sentiment analysis",
+        "Polymarket"
+      ],
+      "visible": true,
+      "translations": {
+        "tr": {
+          "subtitle": "Polymarket trading botları · freelance",
+          "description": "Polymarket tahmin piyasaları için Telegram'dan yönetilen otomatik trading botları. Bir LLM, botlar işlem yapmadan önce sosyal medyayı okuyup ilgili piyasadaki duyguyu (sentiment) ölçüyor."
+        }
+      }
+    },
+    {
       "id": "afa558ae",
       "title": "EatWell2Earn",
       "subtitle": "Telegram mini app on TON",
-      "description": "Upload a photo of a meal, get a nutrition score from a vision model, and earn tokens for eating well. Built as a Telegram mini app on the TON blockchain.",
+      "description": "Upload a photo of a meal, get a nutrition score from a vision model, and earn tokens for eating well. Built as a Telegram mini app on the TON blockchain. This was a bootcamp project located in Berlin w3hub.",
       "year": "2024",
       "image_url": "/images/eatwell2earn.jpg",
       "link": "https://github.com/belimm/eatwell-2-earn",
@@ -117,13 +185,48 @@
   ],
   "experience": [
     {
+      "id": "aef31cca",
+      "kind": "work",
+      "title": "AI Engineer (Full Stack)",
+      "organization": "Ravon Group",
+      "location": "London, UK",
+      "start": "Jun 2026",
+      "end": "Dec 2026",
+      "summary": "B2B AI products: Ravon Sage, an on-premise AI assistant for companies, and Sage Legal for law firms.",
+      "highlights": [
+        "Ravon Sage: report generation, workflow automations and integrations with Google, Microsoft and Slack",
+        "Model training and inference, deployed on-premise and across multiple cloud providers",
+        "Sage Legal: RAG-based legal research over 13M+ Turkish court decisions, with cited legislation and case law",
+        "AI agents for matter summaries and deadline tracking, with lawyer approval steps",
+        "Python/FastAPI and Next.js services on Railway and Docker"
+      ],
+      "visible": true,
+      "translations": {
+        "tr": {
+          "title": "Yapay Zekâ Mühendisi (Full Stack)",
+          "location": "Londra, Birleşik Krallık",
+          "start": "Haz 2026",
+          "end": "Ara 2026",
+          "summary": "B2B yapay zekâ ürünleri: şirketler için kendi sunucularında (on-premise) çalışan yapay zekâ asistanı Ravon Sage ve hukuk büroları için Sage Legal.",
+          "highlights": [
+            "Ravon Sage: rapor üretimi, iş akışı otomasyonları ve Google, Microsoft ve Slack entegrasyonları",
+            "Model eğitimi ve çıkarım (inference); şirket içi sunucularda ve birden fazla bulut sağlayıcısında çalışacak şekilde",
+            "Sage Legal: 13 milyondan fazla Türk mahkeme kararı üzerinde RAG tabanlı hukuki araştırma; ilgili mevzuat ve içtihat atıflarıyla",
+            "Dosya özetleri ve süre takibi için, avukat onayı adımları olan yapay zekâ ajanları",
+            "Railway ve Docker üzerinde Python/FastAPI ve Next.js servisleri"
+          ]
+        }
+      },
+      "link": ""
+    },
+    {
       "id": "66e03e86",
       "kind": "work",
       "title": "Freelance developer",
       "organization": "",
       "location": "Berlin, DE",
       "start": "May 2024",
-      "end": "Present",
+      "end": "Jun 2026",
       "summary": "AI-driven apps, fintech tools and enterprise web platforms for international clients.",
       "highlights": [
         "Mobile apps Peeka and ArmorUp with React Native, Node.js, Firebase and AWS",
@@ -135,7 +238,7 @@
         "tr": {
           "title": "Freelance geliştirici",
           "start": "Mayıs 2024",
-          "end": "Günümüz",
+          "end": "Haz 2026",
           "summary": "Uluslararası müşteriler için yapay zekâ destekli uygulamalar, fintech araçları ve kurumsal web platformları.",
           "highlights": [
             "React Native, Node.js, Firebase ve AWS ile Peeka ve ArmorUp mobil uygulamaları",
@@ -151,7 +254,7 @@
       "kind": "work",
       "title": "Software engineer",
       "organization": "Fibabanka",
-      "location": "Istanbul, TR",
+      "location": "Istanbul",
       "start": "Dec 2022",
       "end": "Apr 2024",
       "summary": "Full-stack on the embedded lending platform used by 50+ partners.",
@@ -165,7 +268,7 @@
       "translations": {
         "tr": {
           "title": "Yazılım mühendisi",
-          "location": "İstanbul, TR",
+          "location": "İstanbul",
           "start": "Ara 2022",
           "end": "Nis 2024",
           "summary": "50'den fazla partnerin kullandığı gömülü kredi platformunda full-stack geliştirme.",
@@ -184,7 +287,7 @@
       "kind": "work",
       "title": "Solution consultant",
       "organization": "Turkcell",
-      "location": "Istanbul, TR",
+      "location": "Istanbul",
       "start": "Dec 2021",
       "end": "Apr 2022",
       "summary": "Ran data operations for Güvende Kal, the Ministry of Health's COVID-19 monitoring app.",
@@ -196,7 +299,7 @@
       "translations": {
         "tr": {
           "title": "Çözüm danışmanı",
-          "location": "İstanbul, TR",
+          "location": "İstanbul",
           "start": "Ara 2021",
           "end": "Nis 2022",
           "summary": "Sağlık Bakanlığı'nın COVID-19 takip uygulaması Güvende Kal'ın veri operasyonlarını yürüttüm.",
@@ -213,7 +316,7 @@
       "kind": "work",
       "title": "Software engineer intern",
       "organization": "Turkcell",
-      "location": "Istanbul, TR",
+      "location": "Istanbul",
       "start": "Jul 2021",
       "end": "Oct 2021",
       "summary": "Internal tools for 250+ employees.",
@@ -225,7 +328,7 @@
       "translations": {
         "tr": {
           "title": "Stajyer yazılım mühendisi",
-          "location": "İstanbul, TR",
+          "location": "İstanbul",
           "start": "Tem 2021",
           "end": "Eki 2021",
           "summary": "250'den fazla çalışan için şirket içi araçlar.",
@@ -256,14 +359,14 @@
           "summary": "Tez: Scalable Analyzer, yük altında monolit ve mikroservis karşılaştırması."
         }
       },
-      "link": "https://www.ue-germany.com"
+      "link": "https://www.ue-germany.com/locations/innovation-hub"
     },
     {
       "id": "19d251d3",
       "kind": "education",
       "title": "BSc Computer Engineering",
       "organization": "Middle East Technical University",
-      "location": "Ankara, TR",
+      "location": "Northern Cyprus Campus, TRNC",
       "start": "Sep 2016",
       "end": "Sep 2022",
       "summary": "Senior project: a crawler that scores web page complexity by depth.",
@@ -272,23 +375,43 @@
       "translations": {
         "tr": {
           "title": "Bilgisayar Mühendisliği Lisansı",
+          "location": "Kuzey Kıbrıs Kampüsü, KKTC",
           "start": "Eyl 2016",
           "end": "Eyl 2022",
           "summary": "Bitirme projesi: web sayfalarının karmaşıklığını derinliğe göre puanlayan bir crawler."
         }
       },
-      "link": "https://www.metu.edu.tr"
+      "link": "https://ncc.metu.edu.tr/"
     }
   ],
   "skills": [
+    {
+      "id": "d08b4a55",
+      "name": "AI",
+      "items": [
+        "LLM integration",
+        "RAG",
+        "Agents & tool calling",
+        "Local models",
+        "Vector databases",
+        "Model training",
+        "Inference",
+        "Workflow automation"
+      ],
+      "translations": {
+        "tr": {
+          "name": "Yapay zekâ"
+        }
+      }
+    },
     {
       "id": "15d3b469",
       "name": "Languages",
       "items": [
         "TypeScript",
+        "Python",
         "Java",
         "Go",
-        "Python",
         "Rust"
       ],
       "translations": {
@@ -315,6 +438,7 @@
       "id": "0de2da4e",
       "name": "Back end",
       "items": [
+        "FastAPI",
         "Node.js",
         "Express",
         "Spring Boot",
@@ -348,8 +472,9 @@
       "items": [
         "AWS",
         "GCP",
-        "Firebase",
+        "Railway",
         "Docker",
+        "Firebase",
         "CI/CD",
         "Linux"
       ],

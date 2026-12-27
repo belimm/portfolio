@@ -10,7 +10,8 @@ export const metadata: Metadata = {
    title: t.meta.title,
    description: t.meta.description,
    alternates: { canonical: '/tr', languages: { en: '/', tr: '/tr' } },
-   openGraph: { locale: 'tr_TR', title: 'Berk Limoncu', description: t.meta.description },
+   // Setting openGraph here replaces the layout's, so the shared preview image is named again.
+   openGraph: { locale: 'tr_TR', title: 'Berk Limoncu', description: t.meta.description, images: '/opengraph-image' },
 };
 
 export default function HomeTr() {

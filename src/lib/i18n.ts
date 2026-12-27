@@ -11,7 +11,7 @@ const en = {
       // Tab title: just the name, so no browser cuts it down to the role.
       title: 'Berk Limoncu',
       description:
-         'Berk Limoncu is a full-stack developer in Istanbul building AI products, with a background in fintech.',
+         'Berk Limoncu is an AI Engineer (Full Stack) in Istanbul building AI products, with a background in fintech.',
    },
    nav: { work: 'Work', experience: 'Experience', skills: 'Skills', contact: 'Contact', sections: 'Sections' },
    header: {
@@ -105,7 +105,7 @@ const tr: Dictionary = {
    meta: {
       title: 'Berk Limoncu',
       description:
-         "Berk Limoncu, İstanbul'da yapay zekâ ürünleri geliştiren, fintech geçmişine sahip bir full-stack geliştirici.",
+         "Berk Limoncu, İstanbul'da yapay zekâ ürünleri geliştiren, fintech geçmişine sahip bir yapay zekâ mühendisi (full stack).",
    },
    nav: { work: 'İşler', experience: 'Deneyim', skills: 'Yetenekler', contact: 'İletişim', sections: 'Bölümler' },
    header: {
