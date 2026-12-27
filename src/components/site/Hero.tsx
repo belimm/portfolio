@@ -5,7 +5,6 @@ import type { GithubActivity } from '../../lib/github';
 import { Dictionary, Locale } from '../../lib/i18n';
 import BinaryField from './BinaryField';
 import CvButton from './CvButton';
-import HeroLens from './HeroLens';
 import GithubPulse, { GithubPulseSkeleton } from './GithubPulse';
 import Highlight from './Highlight';
 import SocialIcon from './SocialIcon';
@@ -29,8 +28,7 @@ export default function Hero({
    return (
       <section className={styles.hero} id="top">
          <BinaryField variant="hero" direction="up" />
-         <HeroLens />
-         <div className={styles.inner} data-lens-source>
+         <div className={styles.inner}>
             <div className={styles.text}>
                <p className={`${styles.kicker} fade-up`}>
                   {profile.role}
